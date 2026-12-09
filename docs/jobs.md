@@ -10,11 +10,11 @@
 | Location | JUD. IAŞI, MUN. IAŞI, STR. VALEA LUPULUI, NR.1 |
 | Website | [https://www.antibiotice.ro](https://www.antibiotice.ro) |
 | Careers | [https://www.antibiotice.ro/cariere/open-position/](https://www.antibiotice.ro/cariere/open-position/) |
-| Last Scraped | 2026-12-08 |
+| Last Scraped | 2026-12-09 |
 
 ## Current Job Listings (5)
 
-_Generated: 2026-12-08T17:54:59.582Z_
+_Generated: 2026-12-09T20:16:36.492Z_
 
 ### Electrician
 
