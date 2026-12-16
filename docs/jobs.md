@@ -10,11 +10,11 @@
 | Location | JUD. IAŞI, MUN. IAŞI, STR. VALEA LUPULUI, NR.1 |
 | Website | [https://www.antibiotice.ro](https://www.antibiotice.ro) |
 | Careers | [https://www.antibiotice.ro/cariere/open-position/](https://www.antibiotice.ro/cariere/open-position/) |
-| Last Scraped | 2026-12-15 |
+| Last Scraped | 2026-12-16 |
 
-## Current Job Listings (5)
+## Current Job Listings (4)
 
-_Generated: 2026-12-15T01:01:20.252Z_
+_Generated: 2026-12-16T02:03:32.393Z_
 
 ### Electrician
 
@@ -33,13 +33,6 @@ _Generated: 2026-12-15T01:01:20.252Z_
 ### Operator exploatare și mentenanță
 
 - **URL:** [https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/](https://www.antibiotice.ro/joburi/operator-exploatare-si-mentenanta-2/)
-- **Work Mode:** on-site
-- **Location:** Iași
-- **Status:** scraped
-
-### Procurement Specialist
-
-- **URL:** [https://www.antibiotice.ro/joburi/procurement-specialist/](https://www.antibiotice.ro/joburi/procurement-specialist/)
 - **Work Mode:** on-site
 - **Location:** Iași
 - **Status:** scraped
