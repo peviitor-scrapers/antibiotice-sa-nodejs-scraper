@@ -419,6 +419,7 @@ const i18n = {
     tag: "Active scraper",
     jobsLabel: "Jobs",
     verifiedLabel: "Verified",
+    citiesLabel: "Cities", lastScrapeLabel: "Last scrape",
     lastCheck: "Last check",
     actionsTitle: "Quick actions",
     actionsSub: "Run the scraper or check its results",
@@ -449,6 +450,7 @@ const i18n = {
     tag: "Scraper activ",
     jobsLabel: "Locuri de muncă",
     verifiedLabel: "Verificate",
+    citiesLabel: "Orașe", lastScrapeLabel: "Ultimul scrape",
     lastCheck: "Ultima verificare",
     actionsTitle: "Acțiuni rapide",
     actionsSub: "Rulează scraper-ul sau vezi rezultatele lui",
@@ -516,14 +518,15 @@ async function loadStats() {
     const comp = cData.company;
     if (comp) {
       const grid = document.getElementById("companyDetails");
+      const t = i18n[document.documentElement.lang] || i18n.ro;
       grid.innerHTML = `
         <div class="company-item"><strong>CIF</strong>${comp.id}</div>
         <div class="company-item"><strong>Brand</strong>${comp.brand}</div>
         <div class="company-item"><strong>Status</strong>${comp.status}</div>
-        <div class="company-item"><strong>Orașe</strong>${(comp.location || []).join(", ") || "—"}</div>
+        <div class="company-item"><strong data-i18n="citiesLabel">${t.citiesLabel}</strong>${(comp.location || []).join(", ") || "—"}</div>
         <div class="company-item"><strong>Website</strong><a href="${(comp.website || [])[0] || "#"}" target="_blank">${(comp.website || [])[0] || "—"}</a></div>
         <div class="company-item"><strong>Career</strong><a href="${(comp.career || [])[0] || "#"}" target="_blank">${(comp.career || [])[0] || "—"}</a></div>
-        <div class="company-item"><strong>Ultimul scrape</strong>${comp.lastScraped || "—"}</div>
+        <div class="company-item"><strong data-i18n="lastScrapeLabel">${t.lastScrapeLabel}</strong>${comp.lastScraped || "—"}</div>
       `;
       window.__companyName = comp.company || COMPANY;
       applyDynamicTitle();
@@ -537,7 +540,8 @@ async function loadStats() {
       headers: { origin: "https://peviitor.ro", referer: "https://peviitor.ro/" }
     });
     const vData = await vRes.json();
-    document.getElementById("verifiedCount").textContent = vData.response.numFound;
+    // The API answers 404 "No jobs found" when a company has none.
+    document.getElementById("verifiedCount").textContent = vRes.status === 404 ? 0 : vData.response.numFound;
   } catch { document.getElementById("verifiedCount").textContent = "?"; }
 
   const now = new Date();
